@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Happy Birthday Jayasudha 🌸</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="light-theme">
+    <!-- Floating Background Elements -->
+    <div class="floating-elements">
+      <span class="heart heart1"></span>
+      <span class="heart heart2"></span>
+      <span class="heart heart3"></span>
+
+      <span class="flower flower1">🌸</span>
+      <span class="flower flower2">🌸</span>
+      <span class="flower flower3">🌸</span>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container">
+      <!-- Header -->
+      <header class="header">
+        <button
+          id="music-btn"
+          class="icon-btn"
+          type="button"
+          title="Toggle music"
+        >
+          <i class="fa-solid fa-music"></i>
+        </button>
+
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          title="Toggle theme"
+        >
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-card">
+          <h1 class="main-title">Happy Birthday Jayasudha 🌸</h1>
+
+          <p class="typing-text">
+            <span id="typed-text"></span>
+          </p>
+
+          <button class="main-btn" id="open-btn">Open Scrapbook 💌</button>
+        </div>
+      </section>
+
+      <!-- Bottom Quote -->
+      <section class="quote-section">
+        <p class="quote-text">
+          “Some friendships become favorite memories forever 💖”
+        </p>
+      </section>
+    </main>
+
+    <!-- Music -->
+    <audio id="bg-music" loop>
+      <source src="music/birthday-music.mpeg" type="audio/mp3" />
+    </audio>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>

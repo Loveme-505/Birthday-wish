@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Unlock Your Memories 🌸</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+
+  <body class="light-theme">
+    <div class="floating-elements">
+      <span class="flower">🌸</span>
+
+      <span class="flower">✨</span>
+
+      <span class="flower">🌸</span>
+    </div>
+
+    <main class="gallery-container">
+      <header class="gallery-header">
+        <button class="icon-btn" onclick="goBack()">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+         <button
+          id="music-btn"
+          class="icon-btn"
+          type="button"
+          title="Toggle music"
+        >
+          <i class="fa-solid fa-music"></i>
+        </button>
+        <button id="theme-toggle" class="icon-btn">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </header>
+
+      <section class="title-section">
+        <h1 class="gallery-title">Unlock Your Memories 🌸</h1>
+
+        <p class="gallery-subtitle">Each bubble hides a little memory ✨</p>
+      </section>
+
+      <section class="gift-section">
+        <div class="gift-stage">
+          <div id="memory-area" class="memory-area hidden">
+            <img id="memory-image" src="" alt="Memory Image" />
+
+            <p id="memory-quote"></p>
+          </div>
+
+          <div class="gift-box" id="gift-box">
+            <div class="petals-container" id="petals-container"></div>
+            <div class="gift-glow"></div>
+
+            <div class="sparkles">
+              <span>✨</span>
+              <span>🌸</span>
+              <span>💖</span>
+              <span>✨</span>
+            </div>
+
+            <div class="gift-lid" id="gift-lid">
+              <img src="images/photos/gift-top.png" alt="Gift lid" />
+            </div>
+
+            <div class="gift-base">
+              <img src="images/photos/gift-bottom.png" alt="Gift box base" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bubble-section">
+        <div class="heart-bubble" data-memory="1"><span>1</span></div>
+        <div class="heart-bubble" data-memory="2"><span>2</span></div>
+        <div class="heart-bubble" data-memory="3"><span>3</span></div>
+
+        <div class="heart-bubble" data-memory="4"><span>4</span></div>
+        <div class="heart-bubble" data-memory="5"><span>5</span></div>
+        <div class="heart-bubble" data-memory="6"><span>6</span></div>
+
+        <div class="heart-bubble" data-memory="7"><span>7</span></div>
+        <div class="heart-bubble" data-memory="8"><span>8</span></div>
+        <div class="heart-bubble" data-memory="9"><span>9</span></div>
+      </section>
+
+      <div class="next-btn-container">
+        <button id="next-btn" class="main-btn">Continue Journey ✨</button>
+      </div>
+    </main>
+    <div class="celebration-popup hidden" id="celebration-popup">
+      <div class="celebration-card">
+        <h2>🌸 All Memories Unlocked 🌸</h2>
+
+        <p>
+          You discovered every little memory hidden here 💖 Thank you for making
+          these moments special ✨
+        </p>
+
+        <button id="celebration-close">Aww 🌸</button>
+      </div>
+    </div>
+    <script src="js/gallery.js"></script>
+    <audio id="bg-music" loop>
+      <source src="music/birthday-music.mpeg" type="audio/mp3" />
+    </audio>
+  </body>
+</html>

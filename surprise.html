@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Final Surprise 🌸</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&family=Nunito:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/surprise.css" />
+  </head>
+
+  <body class="light-theme">
+    <!-- Floating Flowers -->
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+      <!-- Flowers -->
+
+      <span class="flower flower1">🌸</span>
+      <span class="flower flower2">🌸</span>
+      <span class="flower flower3">🌸</span>
+
+      <!-- Hearts -->
+
+      <span class="heart heart1">💖</span>
+      <span class="heart heart2">💕</span>
+      <span class="heart heart3">💗</span>
+    </div>
+
+    <!-- Fireworks Canvas -->
+    <canvas id="fireworks-canvas"></canvas>
+
+    <!-- Main Container -->
+    <main class="surprise-container">
+      <!-- Header -->
+      <header class="surprise-header">
+        <button class="icon-btn" onclick="goBack()">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button
+          id="music-btn"
+          class="icon-btn"
+          type="button"
+          title="Toggle music"
+        >
+          <i class="fa-solid fa-music"></i>
+        </button>
+        <button id="theme-toggle" class="icon-btn">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </header>
+
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <h1 class="surprise-title">One Last Surprise 🌸</h1>
+
+        <p class="surprise-subtitle">
+          Click below for the final birthday magic ✨
+        </p>
+
+        <button class="surprise-btn" id="surprise-btn">Click Me 💌</button>
+      </section>
+
+      <!-- Hidden Message -->
+      <section class="final-message hidden" id="final-message">
+        <h2 id="birthday-heading"></h2>
+
+        <p>
+          Thank you for bringing laughter, chaos, warmth, and beautiful memories
+          into this world 🌸
+        </p>
+
+        <p>
+          Some people quietly become special without even trying… and you are
+          definitely one of them 💖
+        </p>
+        <p>
+          I know after seeing all this Stuff you will get angry on me, but there is a reason now I am sending this
+          to you, I have an urge from the college days onwards that I have to wish you like this on your birthday. I think in in future or next year I 
+          am unable to send wishes like this to you (or) you're not available at that time so I am sending this now.
+        </p>
+        <p>
+              I am really sorry if  I hurt you in any way in past, I have taken your two photos of yours without your permission, I have taken those images to wish on your birthday.I have already deleted those photos from my devices.
+        </p>
+        <p>
+        Some random conversations with you became favorite memories 💫 in my life. I think this message will be last message from my side for you.
+        once again I wish you a very happy birthday and many more happy returns of the day Jayasudha 🌸. Bye and Take care 😇.
+       </p>
+        <p class="ending-line">
+          The world became brighter the day you were born ✨
+        </p>
+        <div class="final-signature">
+          <div class="signature-line"></div>
+
+          <p class="signature-text">
+            Made with ❤️
+            <br />
+            By Your Best Friend 🌸
+          </p>
+        </div>
+      </section>
+
+      <!-- Replay -->
+      <div class="replay-container hidden" id="replay-container">
+        <button class="main-btn" id="replay-btn">Relive The Journey ✨</button>
+      </div>
+      <!-- End Screen -->
+
+      <section class="end-screen hidden" id="end-screen">
+        <h2>✨ The End ✨</h2>
+
+        <p>Thank you for being part of these beautiful memories 🌸</p>
+      </section>
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/surprise.js"></script>
+    <audio id="bg-music" loop>
+      <source src="music/birthday-music.mpeg" type="audio/mp3" />
+    </audio>
+  </body>
+</html>
